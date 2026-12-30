@@ -1,0 +1,94 @@
+{
+  "description": "Физический реквизит из коробки («Похищение Рика»)",
+  "items": [
+    {
+      "id": "box",
+      "name": "Коробка",
+      "chapter": 0,
+      "used_in_scenes": [
+        "ch1_menu"
+      ]
+    },
+    {
+      "id": "god_note",
+      "name": "Стартовая записка Бога",
+      "chapter": 0,
+      "used_in_scenes": [
+        "ch1_menu"
+      ],
+      "text_reference": "content/texts/physical/god_note.txt"
+    },
+    {
+      "id": "investigation_folder",
+      "name": "Папка расследования",
+      "chapter": 1,
+      "used_in_scenes": [
+        "ch1_menu",
+        "ch1_map"
+      ],
+      "contents": [
+        {
+          "name": "Описание дела",
+          "text_reference": "content/texts/physical/case_description.txt"
+        },
+        {
+          "name": "Показания Морти",
+          "text_reference": "content/texts/physical/morty_testimony.txt"
+        },
+        {
+          "name": "Показания Бэт",
+          "text_reference": "content/texts/physical/beth_testimony.txt"
+        }
+      ]
+    },
+    {
+      "id": "black_folder_1",
+      "name": "Папка 1 чёрная",
+      "chapter": 1,
+      "used_in_scenes": [
+        "ch1_menu"
+      ]
+    },
+    {
+      "id": "black_folder_2",
+      "name": "Папка 2 чёрная",
+      "chapter": 2,
+      "used_in_scenes": [
+        "ch1_beth_q3_event",
+        "ch2_menu"
+      ]
+    },
+    {
+      "id": "red_mindblower",
+      "name": "Красная мозговыносяшка",
+      "chapter": 1,
+      "used_in_scenes": [
+        "ch1_garage_mindblowers"
+      ]
+    },
+    {
+      "id": "envelope_111",
+      "name": "Конверт №111",
+      "chapter": 1,
+      "used_in_scenes": [
+        "ch1_garage_table"
+      ]
+    },
+    {
+      "id": "newspaper_articles",
+      "name": "Газета со статьями",
+      "chapter": 2,
+      "used_in_scenes": [
+        "ch2_sc_ads"
+      ]
+    },
+    {
+      "id": "regulation_envelope",
+      "name": "Конверт с регламентом",
+      "chapter": 2,
+      "used_in_scenes": [
+        "ch2_sc_toilet"
+      ]
+    }
+  ]
+}

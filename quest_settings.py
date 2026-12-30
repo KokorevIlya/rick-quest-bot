@@ -1,0 +1,8 @@
+import os
+BOT_TOKEN=os.getenv('BOT_TOKEN') or os.environ['API_TOKEN']
+ADMIN_PASSWORD='7e487f2659645fc2238ab70e68676a03f6dec8fd4e592fa145ffbef53fa327fb'
+AUTHOR_TELEGRAM_ID=6647762522
+MEDIA_CACHE_CHAT_ID=-5565870304
+DB_PATH='data/quest_bot.sqlite3'
+SCENARIO_PATH='config/scenario.json'
+LOG_LEVEL='INFO'

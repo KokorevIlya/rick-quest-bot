@@ -1,0 +1,1003 @@
+{
+  "meta": {
+    "quest_title": "Похищение Рика",
+    "source_workbook": "КАтя.xlsx"
+  },
+  "ui_texts": {
+    "greeting": "content/texts/greeting.txt",
+    "saves_menu": "content/texts/saves_menu.txt",
+    "saves_empty": "content/texts/saves_empty.txt",
+    "reviews_empty": "content/texts/reviews_empty.txt",
+    "review_choose_mode": "content/texts/review_choose_mode.txt",
+    "review_prompt": "content/texts/review_prompt.txt",
+    "review_thanks": "content/texts/review_thanks.txt",
+    "author_words": "content/texts/author_words.txt",
+    "author_message_sent": "content/texts/author_message_sent.txt",
+    "bar_replies": "content/texts/bar_replies.txt",
+    "rick1_closed": "content/texts/ch2_rick1_closed.txt"
+  },
+  "media": {
+    "cover": {
+      "type": "photo",
+      "path": "content/images/cover.jpeg",
+      "excel_title": "Обложка игры"
+    },
+    "saves_menu": {
+      "type": "photo",
+      "path": "content/images/saves_menu.png",
+      "excel_title": "картинка для меню сохранений"
+    },
+    "author_photo": {
+      "type": "photo",
+      "path": "content/images/author_photo.jpeg",
+      "excel_title": "фотка автора"
+    },
+    "map_1": {
+      "type": "photo",
+      "path": "content/images/map_1.png",
+      "excel_title": "Карта №1"
+    },
+    "garage": {
+      "type": "photo",
+      "path": "content/images/garage.jpeg",
+      "excel_title": "фото гаража"
+    },
+    "garage_bike": {
+      "type": "photo",
+      "path": "content/images/garage_bike.jpeg",
+      "excel_title": "фото велосипед"
+    },
+    "garage_table": {
+      "type": "photo",
+      "path": "content/images/garage_table.jpeg",
+      "excel_title": "фото стола"
+    },
+    "garage_shelf": {
+      "type": "photo",
+      "path": "content/images/garage_shelf.jpeg",
+      "excel_title": "фото стелажа"
+    },
+    "garage_mindblowers": {
+      "type": "photo",
+      "path": "content/images/garage_mindblowers.jpeg",
+      "excel_title": "комната мозговыносшек"
+    },
+    "rick_kidnapping": {
+      "type": "video",
+      "path": "content/videos/rick_kidnapping.mp4",
+      "excel_title": "похищение рика"
+    },
+    "room_summer": {
+      "type": "photo",
+      "path": "content/images/room_summer.png",
+      "excel_title": "комната Саммер"
+    },
+    "summer_1": {
+      "type": "photo",
+      "path": "content/images/summer_1.png",
+      "excel_title": "Саммер 1"
+    },
+    "summer_2": {
+      "type": "photo",
+      "path": "content/images/summer_2.jpeg",
+      "excel_title": "Саммер 2"
+    },
+    "summer_3": {
+      "type": "photo",
+      "path": "content/images/summer_3.jpeg",
+      "excel_title": "Саммер 3"
+    },
+    "room_morty": {
+      "type": "photo",
+      "path": "content/images/room_morty.jpeg",
+      "excel_title": "Комната Морти"
+    },
+    "morty_1": {
+      "type": "photo",
+      "path": "content/images/morty_1.jpeg",
+      "excel_title": "Морти 1"
+    },
+    "morty_2": {
+      "type": "photo",
+      "path": "content/images/morty_2.jpeg",
+      "excel_title": "Мотри 2"
+    },
+    "morty_3": {
+      "type": "photo",
+      "path": "content/images/morty_3.jpeg",
+      "excel_title": "Морти 3"
+    },
+    "room_beth": {
+      "type": "photo",
+      "path": "content/images/room_beth.jpeg",
+      "excel_title": "комната Бэт"
+    },
+    "beth_1": {
+      "type": "photo",
+      "path": "content/images/beth_1.jpeg",
+      "excel_title": "Бэт 1"
+    },
+    "beth_2": {
+      "type": "photo",
+      "path": "content/images/beth_2.jpeg",
+      "excel_title": "Бэт 2"
+    },
+    "ricks_appear": {
+      "type": "photo",
+      "path": "content/images/ricks_appear.jpeg",
+      "excel_title": "Появление Рика-1 и Рика-2"
+    },
+    "map_2": {
+      "type": "photo",
+      "path": "content/images/map_2.jpeg",
+      "excel_title": "Карта №2"
+    },
+    "citadel_bar": {
+      "type": "photo",
+      "path": "content/images/citadel_bar.jpeg",
+      "excel_title": "бар цитадели"
+    },
+    "nursery": {
+      "type": "photo",
+      "path": "content/images/nursery.jpeg",
+      "excel_title": "фото питомника"
+    },
+    "nursery_argument": {
+      "type": "photo",
+      "path": "content/images/nursery_argument.jpeg",
+      "excel_title": "Спор в питомнике"
+    },
+    "science_center": {
+      "type": "photo",
+      "path": "content/images/science_center.jpeg",
+      "excel_title": "фото научного центра"
+    },
+    "sc_ads": {
+      "type": "photo",
+      "path": "content/images/sc_ads.jpeg",
+      "excel_title": "фото обявлений"
+    },
+    "sc_computers": {
+      "type": "photo",
+      "path": "content/images/sc_computers.jpeg",
+      "excel_title": "фото компьютеров"
+    },
+    "sc_toilet": {
+      "type": "photo",
+      "path": "content/images/sc_toilet.jpeg",
+      "excel_title": "фото туалета"
+    },
+    "site": {
+      "type": "photo",
+      "path": "content/images/site.jpeg",
+      "excel_title": "сайт"
+    },
+    "rick200_house": {
+      "type": "photo",
+      "path": "content/images/rick200_house.jpeg",
+      "excel_title": "Дом Рика-200"
+    },
+    "victory": {
+      "type": "photo",
+      "path": "content/images/victory.jpeg",
+      "excel_title": "Победа"
+    },
+    "defeat": {
+      "type": "photo",
+      "path": "content/images/defeat.jpeg",
+      "excel_title": "Поражение"
+    },
+    "rick1_0": {
+      "type": "photo",
+      "path": "content/images/rick1_0.jpeg",
+      "excel_title": "Рик-1 0"
+    },
+    "rick1_1": {
+      "type": "photo",
+      "path": "content/images/rick1_1.jpeg",
+      "excel_title": "Рик-1 1"
+    },
+    "rick1_2": {
+      "type": "photo",
+      "path": "content/images/rick1_2.jpeg",
+      "excel_title": "Рик-1 2"
+    },
+    "rick1_3": {
+      "type": "photo",
+      "path": "content/images/rick1_3.jpeg",
+      "excel_title": "Рик-1 3"
+    },
+    "rick2_0": {
+      "type": "photo",
+      "path": "content/images/rick2_0.jpeg",
+      "excel_title": "Рик-2 0"
+    },
+    "rick2_1": {
+      "type": "photo",
+      "path": "content/images/rick2_1.jpeg",
+      "excel_title": "Рик-2 1"
+    },
+    "rick2_2": {
+      "type": "photo",
+      "path": "content/images/rick2_2.jpeg",
+      "excel_title": "Рик-2 2"
+    },
+    "rick2_3": {
+      "type": "photo",
+      "path": "content/images/rick2_3.jpeg",
+      "excel_title": "Рик-2 3"
+    },
+    "rick46_0": {
+      "type": "photo",
+      "path": "content/images/rick46_0.jpeg",
+      "excel_title": "Рик-46 0"
+    },
+    "rick46_1": {
+      "type": "photo",
+      "path": "content/images/rick46_1.jpeg",
+      "excel_title": "Рик-46 1"
+    },
+    "rick46_2": {
+      "type": "photo",
+      "path": "content/images/rick46_2.jpeg",
+      "excel_title": "Рик-46 2"
+    },
+    "rick46_3": {
+      "type": "photo",
+      "path": "content/images/rick46_3.jpeg",
+      "excel_title": "Рик-46 3"
+    },
+    "rick_p_0": {
+      "type": "photo",
+      "path": "content/images/rick_p_0.jpeg",
+      "excel_title": "Рик-П 0"
+    },
+    "rick_p_1": {
+      "type": "photo",
+      "path": "content/images/rick_p_1.jpeg",
+      "excel_title": "Рик-П 1"
+    },
+    "rick_p_2": {
+      "type": "photo",
+      "path": "content/images/rick_p_2.jpeg",
+      "excel_title": "Рик-П 2"
+    },
+    "rick_p_3": {
+      "type": "photo",
+      "path": "content/images/rick_p_3.jpeg",
+      "excel_title": "Рик-П 3"
+    },
+    "rick200_0": {
+      "type": "photo",
+      "path": "content/images/rick200_0.jpeg",
+      "excel_title": "Рик-200 0"
+    },
+    "rick200_1": {
+      "type": "photo",
+      "path": "content/images/rick200_1.jpeg",
+      "excel_title": "Рик-200 1"
+    },
+    "rick200_2": {
+      "type": "photo",
+      "path": "content/images/rick200_2.jpeg",
+      "excel_title": "Рик-200 2"
+    },
+    "rick200_3": {
+      "type": "photo",
+      "path": "content/images/rick200_3.jpeg",
+      "excel_title": "Рик-200 3"
+    },
+    "finale_house": {
+      "type": "photo",
+      "path": "content/images/finale_house.jpeg",
+      "excel_title": "Дом в конце"
+    }
+  },
+  "secret_commands": {
+    "command_1": {
+      "phrases": [
+        "MOZG0412"
+      ],
+      "allowed_chapters": [
+        1
+      ],
+      "allowed_scenes": [
+        "ch1_garage_mindblowers"
+      ],
+      "required_clues": [],
+      "target_scene": "ch1_mindblowers_video",
+      "push_return_scene": false
+    },
+    "command_2": {
+      "phrases": [
+        "https://nauch.konf.rik"
+      ],
+      "target_scene": "ch2_site",
+      "push_return_scene": true
+    },
+    "command_3": {
+      "phrases": [
+        "200nidekonf@binis.com"
+      ],
+      "target_scene": "ch2_rick200_reply",
+      "push_return_scene": true
+    },
+    "command_4": {
+      "phrases": [
+        "Цитадель, 45LNu8, дом 22"
+      ],
+      "target_scene": "ch2_rick200_house",
+      "push_return_scene": true
+    }
+  },
+  "finale": {
+    "accepted_answers": [
+      "Рик-46"
+    ],
+    "prompt_scene": "finale_prompt",
+    "win_scene": "finale_win",
+    "lose_scene": "finale_lose"
+  },
+  "scenes": {
+    "ch1_menu": {
+      "chapter": 1,
+      "kind": "standard",
+      "media": null,
+      "text": null,
+      "buttons": [
+        {
+          "label": "Карта №1",
+          "target": "ch1_map"
+        }
+      ]
+    },
+    "ch1_map": {
+      "chapter": 1,
+      "kind": "standard",
+      "media": "map_1",
+      "text": null,
+      "buttons": [
+        {
+          "label": "Исследовать гараж",
+          "target": "ch1_garage"
+        },
+        {
+          "label": "Допросить Саммер",
+          "target": "ch1_summer",
+          "room_label": "Зайти в комнату Саммер"
+        },
+        {
+          "label": "Допросить Морти",
+          "target": "ch1_morty",
+          "room_label": "Зайти к Морти"
+        },
+        {
+          "label": "Допросить Бэт",
+          "target": "ch1_beth"
+        },
+        {
+          "label": "Уйти",
+          "action": "main_menu"
+        }
+      ]
+    },
+    "ch1_garage": {
+      "chapter": 1,
+      "kind": "standard",
+      "media": "garage",
+      "text": "content/texts/ch1_garage_intro.txt",
+      "buttons": [
+        {
+          "label": "Подойти к велосипеду",
+          "target": "ch1_garage_bike"
+        },
+        {
+          "label": "Подойти к столу",
+          "target": "ch1_garage_table"
+        },
+        {
+          "label": "Исследовать стеллаж",
+          "target": "ch1_garage_shelf"
+        },
+        {
+          "label": "Что за дверь",
+          "target": "ch1_garage_mindblowers"
+        },
+        {
+          "label": "Уйти",
+          "target": "ch1_map"
+        }
+      ]
+    },
+    "ch1_garage_bike": {
+      "chapter": 1,
+      "kind": "standard",
+      "media": "garage_bike",
+      "text": "content/texts/ch1_garage_bike.txt",
+      "buttons": [
+        {
+          "label": "Назад",
+          "target": "ch1_garage"
+        }
+      ]
+    },
+    "ch1_garage_table": {
+      "chapter": 1,
+      "kind": "standard",
+      "media": "garage_table",
+      "text": "content/texts/ch1_garage_table.txt",
+      "grants_clue": "envelope_111",
+      "buttons": [
+        {
+          "label": "Назад",
+          "target": "ch1_garage"
+        }
+      ]
+    },
+    "ch1_garage_shelf": {
+      "chapter": 1,
+      "kind": "standard",
+      "media": "garage_shelf",
+      "text": "content/texts/ch1_garage_shelf.txt",
+      "grants_clue": "garage_shelf",
+      "buttons": [
+        {
+          "label": "Назад",
+          "target": "ch1_garage"
+        }
+      ]
+    },
+    "ch1_garage_mindblowers": {
+      "chapter": 1,
+      "kind": "standard",
+      "media": "garage_mindblowers",
+      "text": "content/texts/ch1_garage_mindblowers.txt",
+      "buttons": [
+        {
+          "label": "Назад",
+          "target": "ch1_garage"
+        }
+      ]
+    },
+    "ch1_mindblowers_video": {
+      "chapter": 1,
+      "kind": "standard",
+      "media": "rick_kidnapping",
+      "text": null,
+      "buttons": [
+        {
+          "label": "Назад",
+          "target": "ch1_garage"
+        }
+      ],
+      "grants_clue": "video_rick_kidnapping"
+    },
+    "ch1_summer": {
+      "chapter": 1,
+      "kind": "interrogation",
+      "media": "room_summer",
+      "text": "content/texts/ch1_summer_intro.txt",
+      "exit_label": "Уйти",
+      "exit_target": "ch1_map",
+      "questions": [
+        {
+          "id": "summer_q1",
+          "question_text": "content/texts/q_summer_1.txt",
+          "answer_text": "content/texts/a_summer_1.txt",
+          "answer_media": "summer_1"
+        },
+        {
+          "id": "summer_q2",
+          "question_text": "content/texts/q_summer_2.txt",
+          "answer_text": "content/texts/a_summer_2.txt",
+          "answer_media": "summer_2"
+        },
+        {
+          "id": "summer_q3",
+          "question_text": "content/texts/q_summer_3.txt",
+          "answer_text": "content/texts/a_summer_3.txt",
+          "answer_media": "summer_3"
+        }
+      ],
+      "after_interrogation": {
+        "scene": "ch1_summer",
+        "text": null
+      }
+    },
+    "ch1_morty": {
+      "chapter": 1,
+      "kind": "interrogation",
+      "media": "room_morty",
+      "text": "content/texts/ch1_morty_intro.txt",
+      "exit_label": "Уйти",
+      "exit_target": "ch1_map",
+      "questions": [
+        {
+          "id": "morty_q1",
+          "question_text": "content/texts/q_morty_1.txt",
+          "answer_text": "content/texts/a_morty_1.txt",
+          "answer_media": "morty_1"
+        },
+        {
+          "id": "morty_q2",
+          "question_text": "content/texts/q_morty_2.txt",
+          "answer_text": "content/texts/a_morty_2.txt",
+          "answer_media": "morty_2"
+        },
+        {
+          "id": "morty_q3",
+          "question_text": "content/texts/q_morty_3.txt",
+          "answer_text": "content/texts/a_morty_3.txt",
+          "answer_media": "morty_3"
+        }
+      ],
+      "after_interrogation": {
+        "scene": "ch1_morty",
+        "text": null
+      }
+    },
+    "ch1_beth": {
+      "chapter": 1,
+      "kind": "interrogation",
+      "media": "room_beth",
+      "text": "content/texts/ch1_beth_intro.txt",
+      "exit_label": "Уйти",
+      "exit_target": "ch1_map",
+      "questions": [
+        {
+          "id": "beth_q1",
+          "question_text": "content/texts/q_beth_1.txt",
+          "answer_text": "content/texts/a_beth_1.txt",
+          "answer_media": "beth_1"
+        },
+        {
+          "id": "beth_q2",
+          "question_text": "content/texts/q_beth_2.txt",
+          "answer_text": "content/texts/a_beth_2.txt",
+          "answer_media": "beth_2"
+        },
+        {
+          "id": "beth_q3",
+          "question_text": "content/texts/q_beth_3.txt",
+          "transition_scene": "ch1_beth_q3_event",
+          "close_chapter_1": true
+        }
+      ]
+    },
+    "ch1_beth_q3_event": {
+      "chapter": 1,
+      "kind": "standard",
+      "media": "ricks_appear",
+      "text": "content/texts/ch1_beth_q3_event.txt",
+      "buttons": [
+        {
+          "label": "Перейти далее",
+          "target": "ch2_menu",
+          "set_chapter": 2
+        }
+      ]
+    },
+    "ch2_menu": {
+      "chapter": 2,
+      "kind": "standard",
+      "media": null,
+      "text": "content/texts/ch2_menu.txt",
+      "clear_return_stack": true,
+      "buttons": [
+        {
+          "label": "Карта №2",
+          "target": "ch2_map"
+        },
+        {
+          "label": "Допросить Рика-1",
+          "target": "ch2_rick1"
+        },
+        {
+          "label": "Допросить Рика-2",
+          "target": "ch2_rick2"
+        },
+        {
+          "label": "Завершить расследование",
+          "target": "finale_prompt"
+        }
+      ]
+    },
+    "ch2_rick1": {
+      "chapter": 2,
+      "kind": "interrogation",
+      "media": "rick1_0",
+      "text": null,
+      "lock_flag": "rick1_closed",
+      "locked_text": "content/texts/ch2_rick1_closed.txt",
+      "locked_fallback_scene": "ch2_menu",
+      "exit_label": "Уйти",
+      "exit_target": "ch2_menu",
+      "questions": [
+        {
+          "id": "rick1_q1",
+          "question_text": "content/texts/q_rick1_1.txt",
+          "answer_text": "content/texts/a_rick1_1.txt",
+          "answer_media": "rick1_1"
+        },
+        {
+          "id": "rick1_q2",
+          "question_text": "content/texts/q_rick1_2.txt",
+          "answer_text": "content/texts/a_rick1_2.txt",
+          "answer_media": "rick1_2"
+        },
+        {
+          "id": "rick1_q3",
+          "question_text": "content/texts/q_rick1_3.txt",
+          "answer_text": "content/texts/a_rick1_3.txt",
+          "answer_media": "rick1_3",
+          "interrupt_to": "ch2_menu",
+          "set_flag": "rick1_closed"
+        }
+      ]
+    },
+    "ch2_rick2": {
+      "chapter": 2,
+      "kind": "interrogation",
+      "media": "rick2_0",
+      "text": null,
+      "exit_label": "Уйти",
+      "exit_target": "ch2_menu",
+      "questions": [
+        {
+          "id": "rick2_q1",
+          "question_text": "content/texts/q_rick2_1.txt",
+          "answer_text": "content/texts/a_rick2_1.txt",
+          "answer_media": "rick2_1"
+        },
+        {
+          "id": "rick2_q2",
+          "question_text": "content/texts/q_rick2_2.txt",
+          "answer_text": "content/texts/a_rick2_2.txt",
+          "answer_media": "rick2_2"
+        },
+        {
+          "id": "rick2_q3",
+          "question_text": "content/texts/q_rick2_3.txt",
+          "answer_text": "content/texts/a_rick2_3.txt",
+          "answer_media": "rick2_3"
+        }
+      ]
+    },
+    "ch2_map": {
+      "chapter": 2,
+      "kind": "standard",
+      "media": "map_2",
+      "text": null,
+      "clear_return_stack": true,
+      "buttons": [
+        {
+          "label": "Пойти в Бар",
+          "target": "ch2_bar"
+        },
+        {
+          "label": "Пойти в питомник Риков",
+          "target": "ch2_nursery"
+        },
+        {
+          "label": "Пойти в научный центр",
+          "target": "ch2_science_center"
+        },
+        {
+          "label": "Вернуться домой",
+          "target": "ch2_menu",
+          "text": "content/texts/ch2_home_return.txt"
+        }
+      ]
+    },
+    "ch2_bar": {
+      "chapter": 2,
+      "kind": "bar",
+      "media": "citadel_bar",
+      "text": "content/texts/ch2_bar_intro.txt",
+      "replies_file": "content/texts/bar_replies.txt",
+      "exit_label": "Уйти",
+      "exit_target": "ch2_map",
+      "visitors": [
+        {
+          "id": "red_hat_rick",
+          "label": "Спросить Рика в красной шапке"
+        },
+        {
+          "id": "heels_rick",
+          "label": "Спросить Рика на каблуках"
+        },
+        {
+          "id": "ducks_rick",
+          "label": "Спросить Рика в уточках"
+        },
+        {
+          "id": "gardener_rick",
+          "label": "Спросить Рика садовника"
+        },
+        {
+          "id": "miner_rick",
+          "label": "Спросить Рика шахтёра"
+        },
+        {
+          "id": "fashion_rick",
+          "label": "Спросить Рика модника"
+        },
+        {
+          "id": "ordinary_rick",
+          "label": "Спросить обычного Рика"
+        },
+        {
+          "id": "other_ordinary_rick",
+          "label": "Спросить другого обычного Рика"
+        }
+      ]
+    },
+    "ch2_nursery": {
+      "chapter": 2,
+      "kind": "standard",
+      "media": "nursery_argument",
+      "text": "content/texts/ch2_nursery_intro.txt",
+      "after_interrogation": {
+        "scene": "ch2_rick46",
+        "media": "nursery",
+        "text": "content/texts/ch2_nursery_after.txt"
+      },
+      "buttons": [
+        {
+          "label": "Поговорить со странным Риком",
+          "target": "ch2_rick46"
+        },
+        {
+          "label": "Поговорить с заведующим Риком",
+          "target": "ch2_rick_p"
+        },
+        {
+          "label": "Уйти",
+          "target": "ch2_map"
+        }
+      ]
+    },
+    "ch2_rick46": {
+      "chapter": 2,
+      "kind": "interrogation",
+      "media": "rick46_0",
+      "text": null,
+      "exit_label": "Уйти",
+      "exit_target": "ch2_nursery",
+      "questions": [
+        {
+          "id": "rick46_q1",
+          "question_text": "content/texts/q_rick46_1.txt",
+          "answer_text": "content/texts/a_rick46_1.txt",
+          "answer_media": "rick46_1"
+        },
+        {
+          "id": "rick46_q2",
+          "question_text": "content/texts/q_rick46_2.txt",
+          "answer_text": "content/texts/a_rick46_2.txt",
+          "answer_media": "rick46_2"
+        },
+        {
+          "id": "rick46_q3",
+          "question_text": "content/texts/q_rick46_3.txt",
+          "answer_text": "content/texts/a_rick46_3.txt",
+          "answer_media": "rick46_3"
+        }
+      ]
+    },
+    "ch2_rick_p": {
+      "chapter": 2,
+      "kind": "interrogation",
+      "media": "rick_p_0",
+      "text": null,
+      "exit_label": "Уйти",
+      "exit_target": "ch2_nursery",
+      "questions": [
+        {
+          "id": "rick_p_q1",
+          "question_text": "content/texts/q_rick_p_1.txt",
+          "answer_text": "content/texts/a_rick_p_1.txt",
+          "answer_media": "rick_p_1"
+        },
+        {
+          "id": "rick_p_q2",
+          "question_text": "content/texts/q_rick_p_2.txt",
+          "answer_text": "content/texts/a_rick_p_2.txt",
+          "answer_media": "rick_p_2"
+        },
+        {
+          "id": "rick_p_q3",
+          "question_text": "content/texts/q_rick_p_3.txt",
+          "answer_text": "content/texts/a_rick_p_3.txt",
+          "answer_media": "rick_p_3"
+        }
+      ]
+    },
+    "ch2_science_center": {
+      "chapter": 2,
+      "kind": "standard",
+      "media": "science_center",
+      "text": "content/texts/ch2_science_center_intro.txt",
+      "buttons": [
+        {
+          "label": "Подойти к объявлениям",
+          "target": "ch2_sc_ads"
+        },
+        {
+          "label": "Подойти к компьютерам",
+          "target": "ch2_sc_computers"
+        },
+        {
+          "label": "Зайти в туалет",
+          "target": "ch2_sc_toilet"
+        },
+        {
+          "label": "Уйти",
+          "target": "ch2_map"
+        }
+      ]
+    },
+    "ch2_sc_ads": {
+      "chapter": 2,
+      "kind": "standard",
+      "media": "sc_ads",
+      "text": "content/texts/ch2_sc_ads.txt",
+      "grants_clue": "newspaper_articles",
+      "buttons": [
+        {
+          "label": "Назад",
+          "target": "ch2_science_center"
+        }
+      ]
+    },
+    "ch2_sc_computers": {
+      "chapter": 2,
+      "kind": "standard",
+      "media": "sc_computers",
+      "text": "content/texts/ch2_sc_computers.txt",
+      "grants_clue": "computers_site_and_command2",
+      "buttons": [
+        {
+          "label": "Назад",
+          "target": "ch2_science_center"
+        }
+      ]
+    },
+    "ch2_sc_toilet": {
+      "chapter": 2,
+      "kind": "standard",
+      "media": "sc_toilet",
+      "text": "content/texts/ch2_sc_toilet.txt",
+      "grants_clue": "regulation_envelope",
+      "buttons": [
+        {
+          "label": "Назад",
+          "target": "ch2_science_center"
+        }
+      ]
+    },
+    "ch2_site": {
+      "chapter": 2,
+      "kind": "standard",
+      "media": "site",
+      "text": "content/texts/ch2_site.txt",
+      "buttons": [
+        {
+          "label": "Назад",
+          "action": "pop_return",
+          "fallback_target": "ch2_science_center"
+        }
+      ],
+      "grants_clue": "command_2_site",
+      "keep_chapter": true
+    },
+    "ch2_rick200_reply": {
+      "chapter": 2,
+      "kind": "standard",
+      "media": null,
+      "text": "content/texts/ch2_rick200_reply.txt",
+      "buttons": [
+        {
+          "label": "Назад",
+          "action": "pop_return",
+          "fallback_target": "ch2_site"
+        }
+      ],
+      "explore_once": true,
+      "grants_clue": "command_3_reply",
+      "keep_chapter": true
+    },
+    "ch2_rick200_house": {
+      "chapter": 2,
+      "kind": "standard",
+      "media": "rick200_house",
+      "text": "content/texts/ch2_rick200_house.txt",
+      "buttons": [
+        {
+          "label": "Поговорить с Риком-200",
+          "target": "ch2_rick200_talk",
+          "push_return": true
+        },
+        {
+          "label": "Назад",
+          "action": "pop_return",
+          "fallback_target": "ch2_map",
+          "skip_return_scene": "ch2_rick200_reply"
+        }
+      ],
+      "explore_once": true,
+      "grants_clue": "command_4_house",
+      "keep_chapter": true
+    },
+    "ch2_rick200_talk": {
+      "chapter": 2,
+      "kind": "interrogation",
+      "media": "rick200_0",
+      "text": null,
+      "exit_label": "Уйти",
+      "exit_action": "pop_return",
+      "exit_target": "ch2_rick200_house",
+      "questions": [
+        {
+          "id": "rick200_q1",
+          "question_text": "content/texts/q_rick200_1.txt",
+          "answer_text": "content/texts/a_rick200_1.txt",
+          "answer_media": "rick200_1"
+        },
+        {
+          "id": "rick200_q2",
+          "question_text": "content/texts/q_rick200_2.txt",
+          "answer_text": "content/texts/a_rick200_2.txt",
+          "answer_media": "rick200_2"
+        },
+        {
+          "id": "rick200_q3",
+          "question_text": "content/texts/q_rick200_3.txt",
+          "answer_text": "content/texts/a_rick200_3.txt",
+          "answer_media": "rick200_3"
+        }
+      ],
+      "keep_chapter": true
+    },
+    "finale_prompt": {
+      "chapter": 2,
+      "kind": "finale_input",
+      "media": "finale_house",
+      "text": "content/texts/finale_question.txt",
+      "buttons": [
+        {
+          "label": "Назад",
+          "target": "ch2_menu"
+        }
+      ]
+    },
+    "finale_win": {
+      "chapter": 2,
+      "kind": "standard",
+      "media": "victory",
+      "text": "content/texts/finale_win.txt",
+      "buttons": [
+        {
+          "label": "Вернуться в главное меню",
+          "action": "main_menu"
+        }
+      ]
+    },
+    "finale_lose": {
+      "chapter": 2,
+      "kind": "standard",
+      "media": "defeat",
+      "text": "content/texts/finale_lose.txt",
+      "buttons": [
+        {
+          "label": "Повторить попытку назвать похитителя",
+          "target": "finale_prompt"
+        },
+        {
+          "label": "Вернуться в главное меню",
+          "action": "main_menu"
+        }
+      ]
+    }
+  }
+}
